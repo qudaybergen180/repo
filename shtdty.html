@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+     <style>
+         body{
+            background:black;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            }
+
+            .battery-top{
+            width:30px;
+            height:10px;
+            background:black;
+            margin:0 auto;
+            border:3px solid silver;
+            border-top-right-radius:8px;
+            border-top-left-radius:8px;
+            }
+
+            .battery-content{
+            width:150px;
+            height:250px;
+            background:black;
+            position:relative;
+            margin:0 auto;
+            border:3px solid silver;
+            border-radius:18px;
+            }
+
+            .charge{
+            position:absolute;
+            bottom:0;
+            width:100%;
+            height:50%;
+            background:yellow;
+            border-radius:15px;
+            animation:charge 4s linear infinite;
+            }
+
+            @keyframes charge{
+            0%{
+               height:10%;
+               background:red;
+            }
+            50%{
+               height:60%;
+               background:yellow;
+            }
+            100%{
+               height:100%;
+               background:lime;
+            }
+         }
+     </style>
+</head>
+<body>
+   <div class="main">
+    <div class="battery-top"></div>
+
+    <div class="battery-content">
+       <div class="charge"></div>
+    </div>
+  </div>
+</body>
+</html>
